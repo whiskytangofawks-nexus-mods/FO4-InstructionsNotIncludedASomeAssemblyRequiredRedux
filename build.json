@@ -1,4 +1,6 @@
 {"version":1,"steps":[
-{"copy":["SomeAssemblyRequired_SWAP.ini","Scripts"]},
-{"compile":["SomeAssemblyRequired.esp","RaiderPAChopShop.esp","SomeAssemblyRequired - LBPAC.esp","CoAPowerArmor.esp","Ashlands - UseVanillaRaiderPA.esp","SotS - UseVanillaRaiderPA.esp"]}
+{"copy":["SomeAssemblyRequired_SWAP.ini","Scripts","fomod"]},
+{"compile":["SomeAssemblyRequired.esp","RaiderPAChopShop.esp","SomeAssemblyRequired - LBPAC.esp","CoAPowerArmor.esp","Ashlands - UseVanillaRaiderPA.esp","SotS - UseVanillaRaiderPA.esp"]},
+{"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
+{"fomod":true}
 ]}
