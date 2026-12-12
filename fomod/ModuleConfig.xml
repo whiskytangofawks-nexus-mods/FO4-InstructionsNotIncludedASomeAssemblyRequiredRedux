@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Instructions Not Included - A Some Assembly Required Redux</moduleName>
+	<requiredInstallFiles>
+		<file source="SomeAssemblyRequired.esp" destination="SomeAssemblyRequired.esp"/>
+		<file source="SomeAssemblyRequired_SWAP.ini" destination="SomeAssemblyRequired_SWAP.ini"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Lore Based Power Armor Changes (LBPAC)">
+							<description>Ports Lore Based Power Armor Changes' balance onto the distribution: each suit has a niche of its own. Its RaiderPAChopShop.esp replaces Raider Power Armor Chop-Shop's plugin, so this mod must win over that one. Needs RaiderPAChopShop.esp, DLCRobot.esm, DLCCoast.esm, DLCNukaWorld.esm, ccBGSFO4044-HellfirePowerArmor.esl, ccBGSFO4115-X02.esl, AOSuperAlloysCohesion.esp.</description>
+							<files>
+								<file source="SomeAssemblyRequired - LBPAC.esp" destination="SomeAssemblyRequired - LBPAC.esp"/>
+								<file source="RaiderPAChopShop.esp" destination="RaiderPAChopShop.esp"/>
+								<folder source="Scripts" destination="Scripts"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="RaiderPAChopShop.esp" state="Active"/>
+												<fileDependency file="DLCRobot.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+												<fileDependency file="ccBGSFO4044-HellfirePowerArmor.esl" state="Active"/>
+												<fileDependency file="ccBGSFO4115-X02.esl" state="Active"/>
+												<fileDependency file="AOSuperAlloysCohesion.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Ashland Station: vanilla raider power armor">
+							<description>Ashland Station's raiders wear vanilla raider power armor, which takes the paint jobs. Faction Paintjob Distributor applies them. Needs AshlandStationSettlement.esp.</description>
+							<files>
+								<file source="Ashlands - UseVanillaRaiderPA.esp" destination="Ashlands - UseVanillaRaiderPA.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="AshlandStationSettlement.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="South of the Sea: vanilla raider power armor">
+							<description>South of the Sea's raiders wear vanilla raider power armor, which takes the paint jobs. Faction Paintjob Distributor applies them. Needs SouthOfTheSea.esm.</description>
+							<files>
+								<file source="SotS - UseVanillaRaiderPA.esp" destination="SotS - UseVanillaRaiderPA.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="SouthOfTheSea.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Children of Atom Power Armor">
+							<description>Ashland Station's and South of the Sea's unique suits become Children of Atom Power Armor, rebalanced against the LBPAC option. It replaces Children of Atom Power Armor's plugin, so this mod must win over that one. Needs CoAPowerArmor.esp, DLCCoast.esm, SouthOfTheSea.esm, AshlandStationSettlement.esp.</description>
+							<files>
+								<file source="CoAPowerArmor.esp" destination="CoAPowerArmor.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="CoAPowerArmor.esp" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="SouthOfTheSea.esm" state="Active"/>
+												<fileDependency file="AshlandStationSettlement.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
