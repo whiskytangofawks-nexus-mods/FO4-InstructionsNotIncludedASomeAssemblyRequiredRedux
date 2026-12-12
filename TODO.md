@@ -8,4 +8,4 @@
 - [ ] T-45's slower movement and reload: confirm whether it is part of T-45's cost, and check the data.
 - [ ] Repair perks differ from Lore Based Power Armor Changes Redux's page on every suit. The module follows design's tiers; confirm the module is the intent.
 - [ ] The Nexus description is out of step with the data: X-01's energy resistance against T-51's, X-02 as "a slightly upgraded T-60", Hellfire as "a slightly upgraded T-51" with "significantly higher energy" resistance, and SuperAlloys as always required.
-- [ ] Publish a minor version: the T-45 F linings add the T-45's battery drain enchantment.
+- [x] Publish a minor version: the T-45 F linings add the T-45's battery drain enchantment.
