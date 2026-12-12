@@ -11,3 +11,5 @@
 !/spec/
 !/spec/**
 !/TODO.md
+!/.github/
+!/.github/**
