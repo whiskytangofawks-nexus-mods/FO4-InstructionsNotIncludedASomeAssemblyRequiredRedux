@@ -8,7 +8,6 @@
 - [ ] X-01's top lining gives less health than the lining below it, 1650 for a set against 2250. T-45, X-02 and Hellfire have the same step down.
 - [ ] The Overboss's suit asks for Armorer 1, and design says it repairs as raider work does.
 - [ ] Danse's T-60 after Blind Betrayal has the game's numbers. The LBPAC module gives it T-60's.
-- [ ] Core explosion: an enemy's core, when shot, explodes, in place of forcing the wearer out of a working suit. The pieces are left broken and can be repaired, and no working frame is left. The suits of the player and companions are spared.
 - [ ] Remove the base game's frames for sale, `PowerArmorFramePurchaseItemAtomCats` and `PowerArmorFramePurchaseItemBoS`, and the X-01 pieces and the Atom Cats' full T-60 from the vendors. Then remove the Creation Club X-02 in the Mass Pike Tunnel.
 - [ ] Spec: take in the frame limit, the core explosion, X-02's and Hellfire's sources, T-51's modifications, which T-60 and X-01 outnumber, and that no suit slows its wearer. The two replacers stay as they are: we want the armor and not the systems.
 - [ ] Repair perks differ from Lore Based Power Armor Changes Redux's page on every suit. The module follows design's tiers; confirm the module is the intent.

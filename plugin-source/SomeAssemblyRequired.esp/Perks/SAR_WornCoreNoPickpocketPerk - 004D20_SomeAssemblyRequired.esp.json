@@ -1,0 +1,51 @@
+{
+  "FormKey": "004D20:SomeAssemblyRequired.esp",
+  "EditorID": "SAR_WornCoreNoPickpocketPerk",
+  "Description": {
+    "TargetLanguage": "English"
+  },
+  "NumRanks": 1,
+  "Hidden": true,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "Conditions": [
+        {
+          "RunOnTabIndex": 1,
+          "Conditions": [
+            {
+              "MutagenObjectType": "ConditionFloat",
+              "ComparisonValue": 1.0,
+              "Data": {
+                "MutagenObjectType": "FunctionConditionData",
+                "Function": "WornHasKeyword",
+                "ParameterOneRecord": "04D8A1:Fallout4.esm",
+                "ParameterOneNumber": 317601
+              }
+            }
+          ]
+        },
+        {
+          "RunOnTabIndex": 2,
+          "Conditions": [
+            {
+              "MutagenObjectType": "ConditionFloat",
+              "ComparisonValue": 1.0,
+              "Data": {
+                "MutagenObjectType": "FunctionConditionData",
+                "Function": "HasKeyword",
+                "ParameterOneRecord": "05BDAA:Fallout4.esm",
+                "ParameterOneNumber": 376234
+              }
+            }
+          ]
+        }
+      ],
+      "PerkEntryID": 0,
+      "EntryPoint": "ModPickpocketChance",
+      "PerkConditionTabCount": 3,
+      "Modification": "Add",
+      "Value": -10000.0
+    }
+  ]
+}

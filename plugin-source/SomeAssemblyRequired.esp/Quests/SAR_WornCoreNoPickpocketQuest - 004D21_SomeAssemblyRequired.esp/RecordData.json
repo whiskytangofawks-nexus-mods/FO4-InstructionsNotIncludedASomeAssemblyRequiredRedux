@@ -1,0 +1,33 @@
+{
+  "FormKey": "004D21:SomeAssemblyRequired.esp",
+  "EditorID": "SAR_WornCoreNoPickpocketQuest",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "SAR_GrantPerkScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PerkToGrant",
+            "Object": "004D20:SomeAssemblyRequired.esp"
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "RunOnce"
+    ]
+  },
+  "UnusedConditions": [],
+  "Aliases": []
+}

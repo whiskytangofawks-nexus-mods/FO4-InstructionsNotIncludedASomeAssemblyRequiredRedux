@@ -4,6 +4,10 @@
 	<requiredInstallFiles>
 		<file source="SomeAssemblyRequired.esp" destination="SomeAssemblyRequired.esp"/>
 		<file source="SomeAssemblyRequired_SWAP.ini" destination="SomeAssemblyRequired_SWAP.ini"/>
+		<file source="Scripts/PowerArmorNPCCoreDestroyScript.pex" destination="Scripts/PowerArmorNPCCoreDestroyScript.pex"/>
+		<file source="Scripts/Source/User/PowerArmorNPCCoreDestroyScript.psc" destination="Scripts/Source/User/PowerArmorNPCCoreDestroyScript.psc"/>
+		<file source="Scripts/SAR_GrantPerkScript.pex" destination="Scripts/SAR_GrantPerkScript.pex"/>
+		<file source="Scripts/Source/User/SAR_GrantPerkScript.psc" destination="Scripts/Source/User/SAR_GrantPerkScript.psc"/>
 	</requiredInstallFiles>
 	<installSteps order="Explicit">
 		<installStep name="Patches">
