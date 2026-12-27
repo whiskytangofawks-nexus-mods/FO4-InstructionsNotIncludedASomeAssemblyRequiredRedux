@@ -30,15 +30,15 @@ A suit a raider rebuilt, such as Nuka-World's Raider Overboss T-51, repairs as r
 
 Each suit is the best choice for something and pays for it elsewhere ([principles](principles.md), Every suit has a niche), and its lore decides which ([principles](principles.md), The world is plausible). A niche spans more than resistances: movement and reload speed, repair perks and materials, the mods a suit accepts, its linings, and fuel economy.
 
-| Suit | Best at | Pays with |
-|---|---|---|
-| Raider | Repairs with no perk | The weakest protection, and few mods |
-| T-45 | Decent protection that is easy to keep repaired | The least protection of the military suits |
-| T-51 | The best protection, and the widest high-tech mods, the jetpack among them | The costliest repairs, in material and perks |
-| T-60 | Endurance: it runs longer on a core, takes more wear before a repair, and uses fewer materials to repair. Radiation protection | Raw power: less protection than T-51. The repair needs more skill |
-| X-02 | The Enclave's suit, as T-60 is the Brotherhood's: T-60's endurance for a player who sides with the Enclave | As T-60 |
-| X-01 | A testbed that takes almost any mod, with far more health than T-51 | Less armor than T-51, and one set to find |
-| Hellfire | Hazardous environments: the most health and radiation resistance of any suit | Less armor than T-51 and X-01 |
+| Suit | Identity | Best at | Pays with |
+|---|---|---|---|
+| Raider | Scrap welded onto a frame by people with no training and no parts. What breaks is hammered flat and put back | Repairs with no perk | The weakest protection, and few mods |
+| T-45 | The first suit, rushed out as the tensions with China grew. It was made to work now and be fixed later, so it is crude, and simple enough for an army to keep running | Decent protection that is easy to keep repaired | The least protection of the military suits |
+| T-51 | The peak of pre-war power armor, made with no thought for cost. It was built to win the war at the front | The best protection, and the widest high-tech mods, the jetpack among them | The costliest repairs, in material and perks |
+| T-60 | T-45's simplicity with T-51's technology, made as the resources ran out. It is the economical all-rounder, which is why the Brotherhood can field it | Endurance: it runs longer on a core, takes more wear before a repair, and uses fewer materials to repair. Radiation protection | Raw power: less protection than T-51. The repair needs more skill |
+| X-02 | X-01 made into a soldier's suit for the Enclave's army, with compromises to get there. Light composites make it quicker than X-01, and it goes to the strike teams that purge the wasteland and take its technology | The Enclave's suit, as T-60 is the Brotherhood's: T-60's endurance for a player who sides with the Enclave | As T-60 |
+| X-01 | An experimental prototype, made to try ideas on and never meant for battle. Nothing about it is standard, and only an expert can work on it | A testbed that takes almost any mod, with far more health than T-51 | Less armor than T-51, and one set to find |
+| Hellfire | The Enclave's X-03, made after the war for the soldier who carries the flamer. It is built to walk through its own fire, and through whatever else would kill the wearer | Hazardous environments: the most health and radiation resistance of any suit | Less armor than T-51 and X-01 |
 
 ## Fuel
 
@@ -48,7 +48,15 @@ Savings add up, a perk's with the suit's. So a full suit's saving is small enoug
 
 ## Linings
 
-A lining tier adds to the armor it fits. The top lining adds the armor's signature enchantment, borrowed from a vanilla or DLC enchantment: T-45 its own battery drain, T-51 explosives resistance, T-60 Automatron energy damage, and the X-01 battery drain for X-01 and Hellfire. X-02's top lining has no signature enchantment yet.
+Every suit's linings climb the same three steps, and each step protects better overall than the one before.
+
+| Step | Linings | What the player picks |
+|---|---|---|
+| Protection | B or C | Ballistic or energy. T-60 raises both evenly, as the versatile suit |
+| Role | D or E | One of two jobs the suit was built for, each with an effect of its own |
+| Signature | F | The best all-round protection, and one powerful effect that no other suit's lining has, as a reward for staying with the suit |
+
+The suit's identity ([Niches](#niches)) picks each effect, and the lining's text says what it does. No lining saves fusion cores beyond its suit's own saving ([Fuel](#fuel)).
 
 ## Damage formula
 
