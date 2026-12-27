@@ -53,7 +53,7 @@
     {
       "MutagenObjectType": "ObjectModIntProperty<Armor+Property>",
       "Property": "Health",
-      "Value": 50,
+      "Value": 150,
       "FunctionType": "Add"
     }
   ]

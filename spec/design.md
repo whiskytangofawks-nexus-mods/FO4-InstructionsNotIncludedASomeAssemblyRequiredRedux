@@ -48,15 +48,15 @@ Savings add up, a perk's with the suit's. So a full suit's saving is small enoug
 
 ## Linings
 
-Every suit's linings climb the same three steps, and each step protects better overall than the one before.
+A suit's linings climb three steps. T-51 and the raider suit keep an order of their own.
 
 | Step | Linings | What the player picks |
 |---|---|---|
 | Protection | B or C | Ballistic or energy. T-60 raises both evenly, as the versatile suit |
-| Role | D or E | One of two jobs the suit was built for, each with an effect of its own |
-| Signature | F | The best all-round protection, and one powerful effect that no other suit's lining has, as a reward for staying with the suit |
+| Role | D or E | One of two jobs the suit was built for |
+| Signature | F | The best all-round protection, as a reward for staying with the suit. Some suits add a powerful effect that no other suit's lining has |
 
-The suit's identity ([Niches](#niches)) picks each effect, and the lining's text says what it does. No lining saves fusion cores beyond its suit's own saving ([Fuel](#fuel)).
+The suit's identity ([Niches](#niches)) picks each effect, and a suit whose identity asks for none has none. The lining's text says what it does. No lining saves fusion cores beyond its suit's own saving ([Fuel](#fuel)).
 
 ## Damage formula
 
