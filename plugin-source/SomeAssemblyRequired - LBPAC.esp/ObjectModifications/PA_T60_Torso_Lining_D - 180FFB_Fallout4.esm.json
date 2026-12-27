@@ -58,6 +58,12 @@
     },
     {
       "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Record": "000892:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 651,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
       "Record": "00088B:SomeAssemblyRequired - LBPAC.esp",
       "Value": 651,
       "FunctionType": "Add"

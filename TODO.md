@@ -2,7 +2,6 @@
 
 - [ ] Display frames: replace a vanilla frame with a display that holds pieces the player takes, and that the player cannot enter. Precedents: Contraptions Workshop's `DLC05WorkshopPowerArmorDisplay01`, an activator with `DLC05:PowerArmorDisplayScript` (it would make Contraptions Workshop a master of the distribution); and the Brotherhood battle site's `BoSM01_BattleSite_BoSRuinedPowerArmor_NonPlayable_01`–`05`, furniture with no battery-insert script and an item list of its own. `NotPlayable` is on every power armor furniture, so it is not what blocks entry. Test in game: build the Contraptions display and fill it; try to enter a battle-site wreck.
 - [ ] `CoAPowerArmor.esp`'s sound `00011E` names `Sound/FX/Tinuvia/CoAPowerArmor/DLC03_QST_AtomM01_WhisperALaughB_2D_01.wav`, which nothing ships. Only the dropped Atom's Holy Armor quest played it.
-- [ ] T-60 D's text promises AP regeneration that the lining does not give.
 - [ ] X-02 on par with T-60. It is weaker in every number, and the top linings widen the gap. Bring its modifications down to T-60's range.
 - [ ] X-01 is the only suit that takes nearly every modification: bring Hellfire's down to those that fit a hazard suit.
 - [ ] The Overboss's suit asks for Armorer 1, and design says it repairs as raider work does.
