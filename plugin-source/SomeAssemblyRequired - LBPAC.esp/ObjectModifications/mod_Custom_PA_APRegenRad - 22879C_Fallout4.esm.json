@@ -1,0 +1,66 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "22879C:Fallout4.esm",
+  "MajorRecordFlagsRaw": 16,
+  "VersionControl": 79108,
+  "EditorID": "mod_Custom_PA_APRegenRad",
+  "Version2": 7,
+  "Fallout4MajorRecordFlags": [
+    "0x10"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Piezonucleic Lining"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Improves Damage and Energy Resistance."
+  },
+  "AttachPoint": "1E32C8:Fallout4.esm",
+  "MajorFlags": [
+    "0x10"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Armor+Property>",
+      "Property": "Value",
+      "Value": 4.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModIntProperty<Armor+Property>",
+      "Property": "Rating",
+      "Value": 2,
+      "Value2": 1,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "1CC46A:Fallout4.esm",
+      "Value": 440,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "1B3FAC:Fallout4.esm",
+      "Value": 440,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "22879E:Fallout4.esm",
+      "Value": 440,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkFloatProperty<Armor+Property>",
+      "Property": "DamageTypeValue",
+      "Record": "060A81:Fallout4.esm",
+      "Value": 2.0,
+      "FunctionType": "Add"
+    }
+  ]
+}

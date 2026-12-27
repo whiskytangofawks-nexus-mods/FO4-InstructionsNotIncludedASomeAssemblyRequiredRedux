@@ -8,7 +8,7 @@
   },
   "Description": {
     "TargetLanguage": "English",
-    "Value": "Inertial Recovery Mesh. Improves Damage Resistance, and greatly reduces fusion core drain."
+    "Value": "Inertial Recovery Mesh. Improves Damage and Energy Resistance."
   },
   "AttachPoint": "17DAA9:Fallout4.esm",
   "TargetOmodKeywords": [
@@ -18,12 +18,6 @@
   ],
   "LooseMod": "00081F:ccBGSFO4044-HellfirePowerArmor.esl",
   "Properties": [
-    {
-      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
-      "Record": "17FE25:Fallout4.esm",
-      "Value": 651,
-      "FunctionType": "Add"
-    },
     {
       "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
       "Property": "Keywords",

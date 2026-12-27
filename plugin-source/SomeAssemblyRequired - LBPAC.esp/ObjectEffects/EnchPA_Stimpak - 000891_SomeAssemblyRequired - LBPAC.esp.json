@@ -1,0 +1,11 @@
+{
+  "FormKey": "000891:SomeAssemblyRequired - LBPAC.esp",
+  "EditorID": "EnchPA_Stimpak",
+  "EnchantType": "Enchantment",
+  "Effects": [
+    {
+      "BaseEffect": "000890:SomeAssemblyRequired - LBPAC.esp",
+      "Data": {}
+    }
+  ]
+}

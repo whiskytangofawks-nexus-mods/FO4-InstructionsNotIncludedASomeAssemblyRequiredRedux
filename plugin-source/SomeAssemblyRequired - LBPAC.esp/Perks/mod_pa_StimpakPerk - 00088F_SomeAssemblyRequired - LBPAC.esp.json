@@ -1,0 +1,49 @@
+{
+  "FormKey": "00088F:SomeAssemblyRequired - LBPAC.esp",
+  "EditorID": "mod_pa_StimpakPerk",
+  "MajorRecordFlagsRaw": 4,
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "NumRanks": 1,
+  "Hidden": true,
+  "MajorFlags": [
+    "NonPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Stimpak Lining"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyActorValue",
+      "Conditions": [
+        {
+          "RunOnTabIndex": 1,
+          "Conditions": [
+            {
+              "MutagenObjectType": "ConditionFloat",
+              "ComparisonValue": 1.0,
+              "Data": {
+                "MutagenObjectType": "FunctionConditionData",
+                "Function": "EPMagic_SpellHasKeyword",
+                "ParameterOneRecord": "04C948:Fallout4.esm",
+                "ParameterOneNumber": 313672
+              }
+            }
+          ]
+        }
+      ],
+      "PerkEntryID": 1,
+      "EntryPoint": "ModSpellMagnitude",
+      "PerkConditionTabCount": 3,
+      "ActorValue": "00088E:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 0.01,
+      "Modification": "MultiplyOnePlusAVMult"
+    }
+  ]
+}

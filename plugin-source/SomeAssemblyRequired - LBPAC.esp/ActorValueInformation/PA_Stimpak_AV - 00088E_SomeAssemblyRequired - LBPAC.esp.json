@@ -1,0 +1,13 @@
+{
+  "FormKey": "00088E:SomeAssemblyRequired - LBPAC.esp",
+  "EditorID": "PA_Stimpak_AV",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "DefaultValue": 0.0,
+  "Flags": [
+    "DefaultToZero"
+  ],
+  "Type": "Variable"
+}

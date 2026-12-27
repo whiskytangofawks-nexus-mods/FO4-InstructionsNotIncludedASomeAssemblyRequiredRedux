@@ -8,7 +8,7 @@
   },
   "Description": {
     "TargetLanguage": "English",
-    "Value": "Prototype Medic Power Armor V2. Adds slight health regeneration."
+    "Value": "Prototype Medic Power Armor V2. Stimpaks heal 5% more per T-45F piece."
   },
   "AttachPoint": "17DAA9:Fallout4.esm",
   "TargetOmodKeywords": [
@@ -20,7 +20,7 @@
   "Properties": [
     {
       "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
-      "Record": "17FE23:Fallout4.esm",
+      "Record": "000891:SomeAssemblyRequired - LBPAC.esp",
       "Value": 651,
       "FunctionType": "Add"
     },
@@ -60,6 +60,13 @@
       "MutagenObjectType": "ObjectModIntProperty<Armor+Property>",
       "Property": "Health",
       "Value": 45,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkFloatProperty<Armor+Property>",
+      "Property": "ActorValues",
+      "Record": "00088E:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 5.0,
       "FunctionType": "Add"
     },
     {
