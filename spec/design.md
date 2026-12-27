@@ -35,8 +35,8 @@ Each suit is the best choice for something and pays for it elsewhere ([principle
 | Raider | Repairs with no perk | The weakest protection, and few mods |
 | T-45 | Decent protection that is easy to keep repaired | The least protection of the military suits |
 | T-51 | The best protection, and the widest high-tech mods, the jetpack among them | The costliest repairs, in material and perks |
-| T-60 | Versatility: the best fuel economy, radiation protection | Less protection than T-51, and Science to repair |
-| X-02 | The Enclave's suit, as T-60 is the Brotherhood's: T-60's versatility for a player who sides with the Enclave | Numbers near T-60's, and Science to repair |
+| T-60 | Endurance: it runs longer on a core, takes more wear before a repair, and uses fewer materials to repair. Radiation protection | Raw power: less protection than T-51. The repair needs more skill |
+| X-02 | The Enclave's suit, as T-60 is the Brotherhood's: T-60's endurance for a player who sides with the Enclave | As T-60 |
 | X-01 | A testbed that takes almost any mod, with far more health than T-51 | Less armor than T-51, and one set to find |
 | Hellfire | Hazardous environments: the most health and radiation resistance of any suit | Less armor than T-51 and X-01 |
 
