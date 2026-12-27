@@ -1,0 +1,13 @@
+{
+  "FormKey": "00088C:SomeAssemblyRequired - LBPAC.esp",
+  "EditorID": "EnchPA_Efficiency4",
+  "EnchantType": "Enchantment",
+  "Effects": [
+    {
+      "BaseEffect": "16939E:Fallout4.esm",
+      "Data": {
+        "Magnitude": 0.04
+      }
+    }
+  ]
+}

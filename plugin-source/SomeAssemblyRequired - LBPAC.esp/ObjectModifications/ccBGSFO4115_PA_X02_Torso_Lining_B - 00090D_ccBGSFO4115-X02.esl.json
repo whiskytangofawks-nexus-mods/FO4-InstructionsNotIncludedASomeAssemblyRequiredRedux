@@ -55,6 +55,19 @@
       "Property": "Health",
       "Value": 75,
       "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Record": "00088B:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 651,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkFloatProperty<Armor+Property>",
+      "Property": "ActorValues",
+      "Record": "00088A:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 8.0,
+      "FunctionType": "Add"
     }
   ]
 }

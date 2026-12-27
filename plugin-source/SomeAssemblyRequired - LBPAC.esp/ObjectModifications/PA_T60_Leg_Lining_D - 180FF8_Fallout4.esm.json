@@ -55,6 +55,19 @@
       "Record": "060A81:Fallout4.esm",
       "Value": 60.0,
       "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Record": "00088C:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 651,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkFloatProperty<Armor+Property>",
+      "Property": "ActorValues",
+      "Record": "00088A:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 4.0,
+      "FunctionType": "Add"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 - [ ] Display frames: replace a vanilla frame with a display that holds pieces the player takes, and that the player cannot enter. Precedents: Contraptions Workshop's `DLC05WorkshopPowerArmorDisplay01`, an activator with `DLC05:PowerArmorDisplayScript` (it would make Contraptions Workshop a master of the distribution); and the Brotherhood battle site's `BoSM01_BattleSite_BoSRuinedPowerArmor_NonPlayable_01`–`05`, furniture with no battery-insert script and an item list of its own. `NotPlayable` is on every power armor furniture, so it is not what blocks entry. Test in game: build the Contraptions display and fill it; try to enter a battle-site wreck.
 - [ ] `CoAPowerArmor.esp`'s sound `00011E` names `Sound/FX/Tinuvia/CoAPowerArmor/DLC03_QST_AtomM01_WhisperALaughB_2D_01.wav`, which nothing ships. Only the dropped Atom's Holy Armor quest played it.
-- [ ] T-60 and X-02: low core use. No T-60 piece or lining slows the drain today, and design says T-60's pieces do. The raider suit's fifth lining has the strongest effect, which is T-60's.
+- [ ] Core savings on linings: only T-60 and X-02 save. The top linings of X-01 and Hellfire save 15% a piece, 90% for a set, and T-45's 10% a piece. The raider suit's fifth lining has the game's 30% saving. Each needs another signature effect, and so does X-02's top lining, which has none.
 - [ ] X-02 on par with T-60. It is weaker in every number, and the top linings widen the gap. Bring its modifications down to T-60's range.
 - [ ] X-01 is the only suit that takes nearly every modification: bring Hellfire's down to those that fit a hazard suit.
 - [ ] X-01's top lining gives less health than the lining below it, 1650 for a set against 2250. T-45, X-02 and Hellfire have the same step down.

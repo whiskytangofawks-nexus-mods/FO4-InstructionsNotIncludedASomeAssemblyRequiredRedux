@@ -1,0 +1,21 @@
+{
+  "FormKey": "00088A:SomeAssemblyRequired - LBPAC.esp",
+  "EditorID": "PA_Efficiency_AV",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Efficiency"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Fusion core savings."
+  },
+  "Abbreviation": {
+    "TargetLanguage": "English",
+    "Value": "Eff"
+  },
+  "DefaultValue": 0.0,
+  "Flags": [
+    "DefaultToZero",
+    "Hardcoded"
+  ]
+}

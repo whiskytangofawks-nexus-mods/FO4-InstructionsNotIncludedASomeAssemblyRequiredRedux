@@ -21,6 +21,19 @@
       "MutagenObjectType": "ObjectModFloatProperty<Armor+Property>",
       "Property": "ColorRemappingIndex",
       "Value": 0.66
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Record": "00088C:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 651,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkFloatProperty<Armor+Property>",
+      "Property": "ActorValues",
+      "Record": "00088A:SomeAssemblyRequired - LBPAC.esp",
+      "Value": 4.0,
+      "FunctionType": "Add"
     }
   ]
 }

@@ -42,11 +42,13 @@ Each suit is the best choice for something and pays for it elsewhere ([principle
 
 ## Fuel
 
-Fuel economy is a strength a suit can have, never a cost. A suit that drains fusion cores faster than vanilla is unusable in a modlist where cores are scarce, such as one with Lunar Fallout Overhaul. T-60's pieces drain cores more slowly, and the advanced suits' and X-01's top linings slow the drain a little.
+Fuel economy is a strength a suit can have, never a cost. A suit that drains fusion cores faster than vanilla is unusable in a modlist where cores are scarce, such as one with Lunar Fallout Overhaul. T-60 and X-02 drain cores more slowly, whatever lining they wear, and X-02 as much as T-60. The torso saves the most, then the legs, then the arms, so a full suit runs the longest. The helmet saves nothing, so a player can leave it off. Each piece shows its saving as Efficiency.
+
+Savings add up, a perk's with the suit's. So a full suit's saving is small enough that no perk makes a core last forever.
 
 ## Linings
 
-A lining tier adds to the armor it fits. The top lining adds the armor's signature enchantment, borrowed from a vanilla or DLC enchantment: T-45 its own battery drain, T-51 explosives resistance, T-60 Automatron energy damage, and the X-01 battery drain for X-01, X-02 and Hellfire.
+A lining tier adds to the armor it fits. The top lining adds the armor's signature enchantment, borrowed from a vanilla or DLC enchantment: T-45 its own battery drain, T-51 explosives resistance, T-60 Automatron energy damage, and the X-01 battery drain for X-01 and Hellfire. X-02's top lining has no signature enchantment yet.
 
 ## Damage formula
 

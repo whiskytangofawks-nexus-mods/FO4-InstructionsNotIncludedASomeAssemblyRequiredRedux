@@ -20,12 +20,6 @@
   "Properties": [
     {
       "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
-      "Record": "17FE25:Fallout4.esm",
-      "Value": 651,
-      "FunctionType": "Add"
-    },
-    {
-      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
       "Property": "Keywords",
       "Record": "18816F:Fallout4.esm",
       "Value": 505,
