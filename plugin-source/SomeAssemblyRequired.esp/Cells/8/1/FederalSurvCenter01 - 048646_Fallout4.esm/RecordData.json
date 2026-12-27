@@ -11276,6 +11276,7 @@
       "FormKey": "004D08:SomeAssemblyRequired.esp",
       "VersionControl": 13442,
       "Base": "140C51:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEFC:Fallout4.esm",
       "Position": "-2813.6064, -1906.5823, -1154.4778",
       "Rotation": "6.28307, 0.0003106686, 5.413416"
     },
@@ -11284,6 +11285,7 @@
       "FormKey": "004D09:SomeAssemblyRequired.esp",
       "VersionControl": 13442,
       "Base": "154AC0:Fallout4.esm",
+      "LeveledItemBaseObject": "22BED4:Fallout4.esm",
       "Position": "-2784.43, -1858.1997, -1152.0684",
       "Rotation": "6.280864, 0.10197784, 3.118001"
     }

@@ -22487,6 +22487,7 @@
         "0x40000000"
       ],
       "Base": "140C50:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEF7:Fallout4.esm",
       "Position": "-667.38416, -2091.1887, 274.113"
     },
     {
@@ -22494,6 +22495,7 @@
       "FormKey": "003DAF:SomeAssemblyRequired.esp",
       "VersionControl": 13442,
       "Base": "140C4C:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEE3:Fallout4.esm",
       "Position": "-701.3259, -2068.8062, 273.65576",
       "Rotation": "9.250245E-05, 0.0007033677, 6.275771"
     }

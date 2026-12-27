@@ -4685,6 +4685,7 @@
         "0x40000000"
       ],
       "Base": "140C4F:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEF1:Fallout4.esm",
       "Position": "853.887, -119.01465, 568.724",
       "Rotation": "0, 0, 1.5000005"
     },
@@ -4698,6 +4699,7 @@
         "0x40000000"
       ],
       "Base": "140C50:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEF6:Fallout4.esm",
       "Position": "778.48706, -108.3454, 558.6862"
     },
     {
@@ -4710,6 +4712,7 @@
         "0x40000000"
       ],
       "Base": "140C51:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEFB:Fallout4.esm",
       "Position": "827.14496, -160.17645, 509.53128",
       "Rotation": "0, 0.00062657316, 4.750203"
     },
@@ -4723,6 +4726,7 @@
         "0x40000000"
       ],
       "Base": "140C4D:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEE7:Fallout4.esm",
       "Position": "873.76996, -157.51068, 568.2698",
       "Rotation": "6.2823596, 6.282449, 6.1346054"
     },
@@ -4731,6 +4735,7 @@
       "FormKey": "003DC2:SomeAssemblyRequired.esp",
       "VersionControl": 13442,
       "Base": "140C4C:Fallout4.esm",
+      "LeveledItemBaseObject": "22BEE2:Fallout4.esm",
       "Position": "804.9795, -211.94376, 557.35046",
       "Rotation": "0, 0, 1.6000026"
     }
