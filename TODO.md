@@ -1,11 +1,16 @@
 # TODO
 
 - [ ] Display frames: replace a vanilla frame with a display that holds pieces the player takes, and that the player cannot enter. Precedents: Contraptions Workshop's `DLC05WorkshopPowerArmorDisplay01`, an activator with `DLC05:PowerArmorDisplayScript` (it would make Contraptions Workshop a master of the distribution); and the Brotherhood battle site's `BoSM01_BattleSite_BoSRuinedPowerArmor_NonPlayable_01`–`05`, furniture with no battery-insert script and an item list of its own. `NotPlayable` is on every power armor furniture, so it is not what blocks entry. Test in game: build the Contraptions display and fill it; try to enter a battle-site wreck.
-- [ ] The two replacers against principle Compatible by default: `CoAPowerArmor.esp` drops Children of Atom Power Armor's quests, and `RaiderPAChopShop.esp` drops Raider Power Armor Chop-Shop's instance naming rules, actor values, perk and spells. Keep, move each to a repository of its own, or turn each into a patch.
 - [ ] `CoAPowerArmor.esp`'s sound `00011E` names `Sound/FX/Tinuvia/CoAPowerArmor/DLC03_QST_AtomM01_WhisperALaughB_2D_01.wav`, which nothing ships. Only the dropped Atom's Holy Armor quest played it.
-- [ ] X-02 sits below T-60 on every axis, energy resistance by a quarter. Check that its numbers are near T-60's, as design's niche says.
-- [ ] X-02 comes from the Enclave, which America Rising 2 adds: check that the distribution does this.
-- [ ] T-45's slower movement and reload: confirm whether it is part of T-45's cost, and check the data.
+- [ ] T-60 and X-02: low core use. No T-60 piece or lining slows the drain today, and design says T-60's pieces do. The raider suit's fifth lining has the strongest effect, which is T-60's.
+- [ ] X-02 on par with T-60. It is weaker in every number, and the top linings widen the gap. Bring its modifications down to T-60's range.
+- [ ] X-01 is the only suit that takes nearly every modification: bring Hellfire's down to those that fit a hazard suit.
+- [ ] X-01's top lining gives less health than the lining below it, 1650 for a set against 2250. T-45, X-02 and Hellfire have the same step down.
+- [ ] The Overboss's suit asks for Armorer 1, and design says it repairs as raider work does.
+- [ ] Danse's T-60 after Blind Betrayal has the game's numbers. The LBPAC module gives it T-60's.
+- [ ] Core explosion: an enemy's core, when shot, explodes, in place of forcing the wearer out of a working suit. The pieces are left broken and can be repaired, and no working frame is left. The suits of the player and companions are spared.
+- [ ] Remove the base game's frames for sale, `PowerArmorFramePurchaseItemAtomCats` and `PowerArmorFramePurchaseItemBoS`, and the X-01 pieces and the Atom Cats' full T-60 from the vendors. Then remove the Creation Club X-02 in the Mass Pike Tunnel.
+- [ ] Spec: take in the frame limit, the core explosion, X-02's and Hellfire's sources, T-51's modifications, which T-60 and X-01 outnumber, and that no suit slows its wearer. The two replacers stay as they are: we want the armor and not the systems.
 - [ ] Repair perks differ from Lore Based Power Armor Changes Redux's page on every suit. The module follows design's tiers; confirm the module is the intent.
 - [ ] The Nexus description is out of step with the data: X-01's energy resistance against T-51's, X-02 as "a slightly upgraded T-60", Hellfire as "a slightly upgraded T-51" with "significantly higher energy" resistance, and SuperAlloys as always required.
 - [x] Publish a minor version: the T-45 F linings add the T-45's battery drain enchantment.
