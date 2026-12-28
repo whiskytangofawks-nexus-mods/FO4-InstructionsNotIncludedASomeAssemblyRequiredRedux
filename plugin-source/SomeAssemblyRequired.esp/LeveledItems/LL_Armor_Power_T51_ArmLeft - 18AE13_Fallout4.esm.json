@@ -1,0 +1,56 @@
+{
+  "FormKey": "18AE13:Fallout4.esm",
+  "VersionControl": 6889158,
+  "EditorID": "LL_Armor_Power_T51_ArmLeft",
+  "FormVersion": 128,
+  "Version2": 1,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "22BF4D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 20,
+        "Reference": "22BEE2:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "22BEE3:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 40,
+        "Reference": "22BEE4:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "22BEE5:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 60,
+        "Reference": "22BEE6:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

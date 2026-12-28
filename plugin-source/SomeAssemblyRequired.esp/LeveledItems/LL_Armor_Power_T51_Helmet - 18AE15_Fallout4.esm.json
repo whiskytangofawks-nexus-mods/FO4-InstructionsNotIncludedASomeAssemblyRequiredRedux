@@ -1,0 +1,56 @@
+{
+  "FormKey": "18AE15:Fallout4.esm",
+  "VersionControl": 6889158,
+  "EditorID": "LL_Armor_Power_T51_Helmet",
+  "FormVersion": 128,
+  "Version2": 1,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "22BF4B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 20,
+        "Reference": "22BEEC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "22BEED:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 40,
+        "Reference": "22BEEE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "22BEEF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 60,
+        "Reference": "22BEF0:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

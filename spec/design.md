@@ -8,6 +8,7 @@ Rarity follows the setting ([principles](principles.md), The world is plausible)
 
 - Raider pieces come from the raiders who wear them, and T-45 and T-51 pieces lie scattered across the Commonwealth, most where the military or a faction would have kept them. A place that held a full frame holds one or two pieces.
 - A loose piece has the standard lining. Where someone kept a suit ready to use, such as a command post or a sealed shelter, its pieces share one protection lining, B or C, whatever the player's level.
+- An ordinary enemy's lining stops at C, and a boss's can reach F. A better lining needs a higher level, and a better suit reaches F later. The Brotherhood wears the lining of its rank. Nobody sells F.
 - X-01 exists as one set, scattered piece by piece.
 - T-60 comes only from the Brotherhood of Steel, and X-02 from the Enclave, which America Rising 2 adds.
 - Where a vanilla frame stood, a supply cache stands: chems, weapons, ammo and explosives.

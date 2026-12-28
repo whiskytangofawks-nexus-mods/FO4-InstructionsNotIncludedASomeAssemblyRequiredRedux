@@ -1,0 +1,26 @@
+{
+  "FormKey": "22BEC9:Fallout4.esm",
+  "VersionControl": 6889158,
+  "EditorID": "LL_Armor_Power_T45_ArmRight_B",
+  "FormVersion": 128,
+  "Version2": 1,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "154ABE:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "FilterKeywordChances": [
+    {
+      "FilterKeyword": "191648:Fallout4.esm",
+      "Chance": 2.3283064370807974E-08
+    }
+  ]
+}

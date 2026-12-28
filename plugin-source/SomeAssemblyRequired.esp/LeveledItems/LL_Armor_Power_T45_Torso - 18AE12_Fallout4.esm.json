@@ -1,0 +1,56 @@
+{
+  "FormKey": "18AE12:Fallout4.esm",
+  "VersionControl": 6889158,
+  "EditorID": "LL_Armor_Power_T45_Torso",
+  "FormVersion": 128,
+  "Version2": 2,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "22BF4E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "22BEDD:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 25,
+        "Reference": "22BEDE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Reference": "22BEDF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Reference": "22BEE0:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "22BEE1:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

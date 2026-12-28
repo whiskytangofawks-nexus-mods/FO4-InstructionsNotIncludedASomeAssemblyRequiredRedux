@@ -1,0 +1,50 @@
+{
+  "FormKey": "000855:ccBGSFO4044-HellfirePowerArmor.esl",
+  "VersionControl": 8939,
+  "EditorID": "ccBGSFO4044_LL_Armor_Power_Hellfire_Leveled",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000807:ccBGSFO4044-HellfirePowerArmor.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "000853:ccBGSFO4044-HellfirePowerArmor.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "000857:ccBGSFO4044-HellfirePowerArmor.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 45,
+        "Reference": "000854:ccBGSFO4044-HellfirePowerArmor.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 60,
+        "Reference": "000858:ccBGSFO4044-HellfirePowerArmor.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 75,
+        "Reference": "000856:ccBGSFO4044-HellfirePowerArmor.esl",
+        "Count": 1
+      }
+    }
+  ]
+}

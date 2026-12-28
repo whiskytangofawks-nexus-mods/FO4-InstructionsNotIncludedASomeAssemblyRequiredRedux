@@ -1,0 +1,22 @@
+{
+  "FormKey": "137819:Fallout4.esm",
+  "VersionControl": 4595261,
+  "EditorID": "LLI_Vendor_PowerArmor_Unique",
+  "FormVersion": 118,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Unused": -8269,
+        "Reference": "13781B:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    }
+  ]
+}

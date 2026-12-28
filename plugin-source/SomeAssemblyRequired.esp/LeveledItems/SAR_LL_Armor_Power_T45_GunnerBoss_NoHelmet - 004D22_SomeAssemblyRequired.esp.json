@@ -1,0 +1,44 @@
+{
+  "FormKey": "004D22:SomeAssemblyRequired.esp",
+  "EditorID": "SAR_LL_Armor_Power_T45_GunnerBoss_NoHelmet",
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "22BF54:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE0E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE10:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE11:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE12:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

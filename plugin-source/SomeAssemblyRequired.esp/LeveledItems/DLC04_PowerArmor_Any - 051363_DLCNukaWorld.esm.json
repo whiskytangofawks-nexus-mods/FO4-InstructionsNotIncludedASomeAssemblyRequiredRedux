@@ -1,0 +1,33 @@
+{
+  "FormKey": "051363:DLCNukaWorld.esm",
+  "VersionControl": 6234349,
+  "EditorID": "DLC04_PowerArmor_Any",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "137815:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "137816:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "137817:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

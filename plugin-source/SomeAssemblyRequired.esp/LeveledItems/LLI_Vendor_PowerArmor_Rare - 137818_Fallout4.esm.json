@@ -1,0 +1,31 @@
+{
+  "FormKey": "137818:Fallout4.esm",
+  "VersionControl": 4595261,
+  "EditorID": "LLI_Vendor_PowerArmor_Rare",
+  "FormVersion": 118,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Unused": -8269,
+        "Reference": "137817:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 35,
+        "Unused": -8269,
+        "Reference": "13781A:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    }
+  ]
+}

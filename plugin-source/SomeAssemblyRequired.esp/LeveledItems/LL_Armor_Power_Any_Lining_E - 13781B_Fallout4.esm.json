@@ -1,0 +1,181 @@
+{
+  "FormKey": "13781B:Fallout4.esm",
+  "VersionControl": 4595261,
+  "EditorID": "LL_Armor_Power_Any_Lining_E",
+  "FormVersion": 118,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 42,
+        "Unused": -8269,
+        "Reference": "154ABD:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Unused": -8269,
+        "Reference": "154ABE:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Unused": -8269,
+        "Reference": "154ABF:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Unused": -8269,
+        "Reference": "154AC0:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Unused": -8269,
+        "Reference": "154AC1:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Unused": -8269,
+        "Reference": "154AC2:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Unused": -8269,
+        "Reference": "140C4C:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Unused": -8269,
+        "Reference": "140C4D:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Unused": -8269,
+        "Reference": "140C4E:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Unused": -8269,
+        "Reference": "140C4F:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Unused": -8269,
+        "Reference": "140C50:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Unused": -8269,
+        "Reference": "140C51:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Unused": -8269,
+        "Reference": "140C3D:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Unused": -8269,
+        "Reference": "140C45:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Unused": -8269,
+        "Reference": "140C4A:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Unused": -8269,
+        "Reference": "140C49:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Unused": -8269,
+        "Reference": "140C3F:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Unused": -8269,
+        "Reference": "140C42:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    }
+  ],
+  "FilterKeywordChances": [
+    {
+      "FilterKeyword": "192D9B:Fallout4.esm",
+      "Chance": 2.3283064370807974E-08
+    }
+  ]
+}

@@ -28,28 +28,28 @@
     },
     {
       "Data": {
-        "Level": 15,
+        "Level": 20,
         "Reference": "0008FF:RaiderPAChopShop.esp",
         "Count": 1
       }
     },
     {
       "Data": {
-        "Level": 20,
+        "Level": 30,
         "Reference": "000A27:RaiderPAChopShop.esp",
         "Count": 1
       }
     },
     {
       "Data": {
-        "Level": 25,
+        "Level": 35,
         "Reference": "000A28:RaiderPAChopShop.esp",
         "Count": 1
       }
     },
     {
       "Data": {
-        "Level": 30,
+        "Level": 40,
         "Reference": "000A29:RaiderPAChopShop.esp",
         "Count": 1
       }
