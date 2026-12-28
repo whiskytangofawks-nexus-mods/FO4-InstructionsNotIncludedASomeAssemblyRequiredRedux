@@ -211,6 +211,79 @@
           "DontUseAll": true
         }
       ]
+    },
+    {
+      "LevelMax": 14,
+      "Keywords": [
+        "000002:ccBGSFO4044-HellfirePowerArmor.esl"
+      ],
+      "Includes": [
+        {
+          "Mod": "000808:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0008CF:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0008F1:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "077D3A:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "LevelMin": 15,
+      "LevelMax": 29,
+      "Keywords": [
+        "000002:ccBGSFO4044-HellfirePowerArmor.esl"
+      ],
+      "Includes": [
+        {
+          "Mod": "000808:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0008D0:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0008F1:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "077D3A:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "LevelMin": 30,
+      "Keywords": [
+        "000002:ccBGSFO4044-HellfirePowerArmor.esl"
+      ],
+      "Includes": [
+        {
+          "Mod": "000808:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0008D1:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0008F1:ccBGSFO4044-HellfirePowerArmor.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "077D3A:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
     }
   ]
 }
