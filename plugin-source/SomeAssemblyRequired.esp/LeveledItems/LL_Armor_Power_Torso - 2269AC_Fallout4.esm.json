@@ -1,0 +1,34 @@
+{
+  "FormKey": "2269AC:Fallout4.esm",
+  "VersionControl": 6889150,
+  "EditorID": "LL_Armor_Power_Torso",
+  "FormVersion": 128,
+  "Version2": 1,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "154AC2:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 14,
+        "Reference": "140C51:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 21,
+        "Reference": "140C42:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

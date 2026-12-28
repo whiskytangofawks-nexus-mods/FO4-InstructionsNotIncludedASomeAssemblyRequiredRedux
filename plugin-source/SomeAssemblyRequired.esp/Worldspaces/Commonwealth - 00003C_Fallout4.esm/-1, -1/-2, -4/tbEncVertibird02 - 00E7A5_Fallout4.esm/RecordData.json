@@ -595,8 +595,10 @@
       "MutagenObjectType": "PlacedObject",
       "FormKey": "0000EC:SomeAssemblyRequired.esp",
       "VersionControl": 13442,
-      "Base": "0928C8:Fallout4.esm",
-      "LeveledItemBaseObject": "000134:SomeAssemblyRequired.esp",
+      "Base": "004D28:SomeAssemblyRequired.esp",
+      "Lock": {
+        "Level": "Expert"
+      },
       "Position": "-33157.31, -110773.51, 2070.5688",
       "Rotation": "0, 0, 3.183189"
     },
