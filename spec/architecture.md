@@ -5,7 +5,7 @@
 | Module | Owns | Masters beyond the game and its DLCs |
 |---|---|---|
 | `SomeAssemblyRequired.esp` | Distribution: every power armor placement and spawn, and the sets it swaps. | |
-| `SomeAssemblyRequired_SWAP.ini` | The leveled vanilla sets that other mods place, swapped through Base Object Swapper. | |
+| `SomeAssemblyRequired_SWAP.ini` | The leveled vanilla sets that other mods place, and the Creation Club quest's X-02, swapped through Base Object Swapper. | |
 | `SomeAssemblyRequired - LBPAC.esp` | The LBPAC module: armor stats, linings, repair recipes, the damage formula, and the loading screens and terminals that describe the armor. | `SomeAssemblyRequired.esp`, SuperAlloys, Raider Power Armor Chop-Shop, the Creation Club X-02 and Hellfire |
 | `Scripts/PowerArmorExoPAWorkbenchPerkScript` | The player's repair tokens, at a power armor workbench. | |
 | `RaiderPAChopShop.esp` | Replaces Raider Power Armor Chop-Shop's plugin of the same name. | |

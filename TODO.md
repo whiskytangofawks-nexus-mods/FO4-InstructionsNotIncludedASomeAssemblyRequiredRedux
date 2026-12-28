@@ -6,7 +6,7 @@
 - [ ] X-01 is the only suit that takes nearly every modification: bring Hellfire's down to those that fit a hazard suit.
 - [ ] The Overboss's suit asks for Armorer 1, and design says it repairs as raider work does.
 - [ ] Danse's T-60 after Blind Betrayal has the game's numbers. The LBPAC module gives it T-60's.
-- [ ] Remove the base game's frames for sale, `PowerArmorFramePurchaseItemAtomCats` and `PowerArmorFramePurchaseItemBoS`, and the X-01 pieces and the Atom Cats' full T-60 from the vendors. Then remove the Creation Club X-02 in the Mass Pike Tunnel.
+- [ ] Remove the base game's frames for sale, `PowerArmorFramePurchaseItemAtomCats` and `PowerArmorFramePurchaseItemBoS`, and the Atom Cats' full T-60 from the vendors.
 - [ ] Spec: take in the frame limit, the core explosion, X-02's and Hellfire's sources, T-51's modifications, which T-60 and X-01 outnumber, and that no suit slows its wearer. The two replacers stay as they are: we want the armor and not the systems.
 - [ ] Repair perks differ from Lore Based Power Armor Changes Redux's page on every suit. The module follows design's tiers; confirm the module is the intent.
 - [ ] The Nexus description is out of step with the data: X-01's energy resistance against T-51's, X-02 as "a slightly upgraded T-60", Hellfire as "a slightly upgraded T-51" with "significantly higher energy" resistance, and SuperAlloys as always required.
