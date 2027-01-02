@@ -19481,19 +19481,6 @@
       "Base": "140C4E:Fallout4.esm",
       "Position": "-4900.502, 410.39255, -186.99414",
       "Rotation": "0, 0, 2.1168156"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "003DB2:SomeAssemblyRequired.esp",
-      "MajorRecordFlagsRaw": 1107296256,
-      "VersionControl": 13442,
-      "Fallout4MajorRecordFlags": [
-        "0x2000000",
-        "0x40000000"
-      ],
-      "Base": "140C52:Fallout4.esm",
-      "Position": "-4933.03, 420.6581, -187.23187",
-      "Rotation": "0, 0, 2.5999994"
     }
   ],
   "MajorFlags": [

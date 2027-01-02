@@ -85,20 +85,6 @@
       },
       {
         "MutagenObjectType": "PlacedObject",
-        "FormKey": "1D036F:Fallout4.esm",
-        "MajorRecordFlagsRaw": 3072,
-        "VersionControl": 13442,
-        "Fallout4MajorRecordFlags": [
-          "0x400",
-          "InitiallyDisabled"
-        ],
-        "Base": "18AE56:Fallout4.esm",
-        "LocationReference": "211741:Fallout4.esm",
-        "Position": "-75468.836, 1025.1302, 4042.7473",
-        "Rotation": "0, 0, 2.9831882"
-      },
-      {
-        "MutagenObjectType": "PlacedObject",
         "FormKey": "210807:Fallout4.esm",
         "MajorRecordFlagsRaw": 1024,
         "VersionControl": 13442,

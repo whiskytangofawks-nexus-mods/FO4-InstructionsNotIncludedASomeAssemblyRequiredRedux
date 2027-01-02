@@ -1,0 +1,120 @@
+{
+  "FormKey": "004D2E:SomeAssemblyRequired.esp",
+  "MajorRecordFlagsRaw": 33554436,
+  "VersionControl": 79108,
+  "EditorID": "SAR_PowerArmorDisplay_T45_Torso",
+  "Version2": 7,
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable",
+    "0x2000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "SAR_DisplayFrameScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FurnitureTypePowerArmor",
+            "Object": "03430B:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-40, -31, 0",
+    "Second": "40, 14, 138"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Power Armor (Seized Frame)"
+  },
+  "Model": {
+    "File": "Furniture\\PowerArmor\\CharacterAssets\\PowerArmorFurniture.nif",
+    "Data": "0x04000000030000000000000001000000000000008DE6DFE8646473000024EAAA548AD98B646473000024EAAA4A630C6B646473000024EAAA"
+  },
+  "Keywords": [
+    "03430B:Fallout4.esm",
+    "0BA2F6:Fallout4.esm",
+    "16FF02:Fallout4.esm",
+    "12F848:Fallout4.esm"
+  ],
+  "PNAM": "0x00000000",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Enter"
+  },
+  "Flags": [
+    "IgnoredBySandbox",
+    "HasModel"
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "22BF4E:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "BenchType": "PowerArmor",
+  "MarkerModel": "Furniture\\PowerArmor\\CharacterAssets\\PowerArmorFurniture.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "0, -75.813, 0",
+      "Keyword": "05BDA8:Fallout4.esm",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "AttachParentSlots": [
+    "055F8C:Fallout4.esm",
+    "055F8D:Fallout4.esm",
+    "055F8E:Fallout4.esm",
+    "055F8F:Fallout4.esm",
+    "055F90:Fallout4.esm",
+    "03DAFC:Fallout4.esm",
+    "056720:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Includes": [
+        {
+          "Mod": "05671F:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "HasContainer",
+    "PowerArmor"
+  ]
+}

@@ -1,6 +1,7 @@
 # TODO
 
 - [ ] The Vim, Nuka-Cola and Quantum showpiece suits become display frames, with `SAR_DisplayFrameScript`. The Vim frame has an unlock script of its own, which the display keeps.
+- [ ] Plain T-45 arms, legs and torsos are labelled "Atom Cats". The LBPAC module gives each T-45 piece a paint template with `PA_T60_Material_AtomCat`. Its `AddonIndex` is 0 on these pieces and 9 on the helmet, which has no label.
 - [ ] `CoAPowerArmor.esp`'s sound `00011E` names `Sound/FX/Tinuvia/CoAPowerArmor/DLC03_QST_AtomM01_WhisperALaughB_2D_01.wav`, which nothing ships. Only the dropped Atom's Holy Armor quest played it.
 - [ ] X-02 on par with T-60. It is weaker in every number, and the top linings widen the gap. Bring its modifications down to T-60's range.
 - [ ] X-01 is the only suit that takes nearly every modification: bring Hellfire's down to those that fit a hazard suit.

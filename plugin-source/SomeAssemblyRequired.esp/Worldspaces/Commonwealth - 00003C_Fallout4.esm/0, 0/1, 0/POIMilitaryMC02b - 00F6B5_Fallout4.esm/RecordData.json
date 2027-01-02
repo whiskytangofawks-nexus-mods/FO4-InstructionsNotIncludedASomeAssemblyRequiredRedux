@@ -483,22 +483,6 @@
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "1532C4:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "VersionControl": 13442,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "18AE55:Fallout4.esm",
-      "LocationReference": "16C096:Fallout4.esm",
-      "Ownership": {
-        "Owner": "01C21C:Fallout4.esm"
-      },
-      "Position": "33375.395, 6710.3394, 544.1857",
-      "Rotation": "0, 0, 2.114002"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "00174C:SomeAssemblyRequired.esp",
       "VersionControl": 13442,
       "Base": "064A47:Fallout4.esm",
@@ -541,19 +525,6 @@
       "Base": "0707F9:Fallout4.esm",
       "Position": "33268.4, 6691.047, 547.30505",
       "Rotation": "0, 0, 2.1000063"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "002E4B:SomeAssemblyRequired.esp",
-      "MajorRecordFlagsRaw": 1107296256,
-      "VersionControl": 13442,
-      "Fallout4MajorRecordFlags": [
-        "0x2000000",
-        "0x40000000"
-      ],
-      "Base": "154AC0:Fallout4.esm",
-      "Position": "33380.793, 6748.07, 572.56415",
-      "Rotation": "0, 0, 0.70000094"
     }
   ],
   "MajorFlags": [

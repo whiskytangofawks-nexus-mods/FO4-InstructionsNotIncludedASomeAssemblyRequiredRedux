@@ -5,9 +5,10 @@
 | Module | Owns | Masters beyond the game and its DLCs |
 |---|---|---|
 | `SomeAssemblyRequired.esp` | Distribution: every power armor placement and spawn, and the sets it swaps. | |
-| `SomeAssemblyRequired_SWAP.ini` | The leveled vanilla sets that other mods place, and the Creation Club quest's X-02, swapped through Base Object Swapper. | |
+| `SomeAssemblyRequired_SWAP.ini` | The leveled vanilla sets that other mods place, the game's frames that become display frames, and the Creation Club quest's X-02, swapped through Base Object Swapper. | |
 | `SomeAssemblyRequired - LBPAC.esp` | The LBPAC module: armor stats, linings, repair recipes, the damage formula, and the loading screens and terminals that describe the armor. | `SomeAssemblyRequired.esp`, SuperAlloys, Raider Power Armor Chop-Shop, the Creation Club X-02 and Hellfire |
 | `Scripts/PowerArmorExoPAWorkbenchPerkScript` | The player's repair tokens, at a power armor workbench. | |
+| `Scripts/SAR_DisplayFrameScript` | A display frame: it shows its pieces, and the player cannot enter it. | |
 | `RaiderPAChopShop.esp` | Replaces Raider Power Armor Chop-Shop's plugin of the same name. | |
 | `CoAPowerArmor.esp` | Replaces Children of Atom Power Armor's plugin of the same name, and fits its armor into South of the Sea and Ashlands. | South of the Sea, Ashlands |
 | `Ashlands - UseVanillaRaiderPA.esp` | Ashlands' power armor, set to the vanilla raider armor. | Ashlands |

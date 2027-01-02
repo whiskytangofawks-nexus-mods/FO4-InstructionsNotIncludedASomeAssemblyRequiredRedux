@@ -11240,23 +11240,6 @@
       "CombinedMesh": 260715577
     }
   ],
-  "Persistent": [
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "152AA8:Fallout4.esm",
-      "MajorRecordFlagsRaw": 1073744896,
-      "VersionControl": 13442,
-      "Fallout4MajorRecordFlags": [
-        "0x400",
-        "InitiallyDisabled",
-        "0x40000000"
-      ],
-      "Base": "18AE56:Fallout4.esm",
-      "LocationReference": "04896A:Fallout4.esm",
-      "Position": "-2902.8823, -2008.5164, -1150.7491",
-      "Rotation": "0, 0, 5.497789"
-    }
-  ],
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -11270,24 +11253,6 @@
       "LocationReference": "04896A:Fallout4.esm",
       "Position": "-2902.8823, -2008.5164, -1150.7491",
       "Rotation": "0, 0, 5.497789"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "004D08:SomeAssemblyRequired.esp",
-      "VersionControl": 13442,
-      "Base": "140C51:Fallout4.esm",
-      "LeveledItemBaseObject": "22BEFC:Fallout4.esm",
-      "Position": "-2813.6064, -1906.5823, -1154.4778",
-      "Rotation": "6.28307, 0.0003106686, 5.413416"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "004D09:SomeAssemblyRequired.esp",
-      "VersionControl": 13442,
-      "Base": "154AC0:Fallout4.esm",
-      "LeveledItemBaseObject": "22BED4:Fallout4.esm",
-      "Position": "-2784.43, -1858.1997, -1152.0684",
-      "Rotation": "6.280864, 0.10197784, 3.118001"
     }
   ],
   "MajorFlags": [
