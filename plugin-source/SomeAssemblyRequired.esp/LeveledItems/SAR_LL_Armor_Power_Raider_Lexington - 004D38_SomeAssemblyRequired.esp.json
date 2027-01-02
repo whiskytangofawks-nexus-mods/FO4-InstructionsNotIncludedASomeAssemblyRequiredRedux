@@ -1,0 +1,40 @@
+{
+  "FormKey": "004D38:SomeAssemblyRequired.esp",
+  "EditorID": "SAR_LL_Armor_Power_Raider_Lexington",
+  "FormVersion": 128,
+  "Version2": 2,
+  "MaxCount": 5,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE24:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1533A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE21:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "18AE3B:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

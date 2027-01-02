@@ -1,0 +1,31 @@
+{
+  "FormKey": "004D34:SomeAssemblyRequired.esp",
+  "EditorID": "SAR_ConcordPowerArmorNote",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 7, 1"
+  },
+  "PreviewTransform": "1B5EF2:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Haul it all"
+  },
+  "Model": {
+    "File": "Props\\Note_LowPoly.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "BookText": {
+    "TargetLanguage": "English",
+    "Value": "<font face='$HandwrittenFont'>Helmet's gone to Jared. Arms and legs go to the big guy on the roof in Lexington, he's been bitching about his since the ghouls chewed on them. Chest is beat to shit, so it goes last.\r\n\r\nNobody climbs in. No core, no point, and I'm not explaining to Jared why you're stuck in it.\r\n\r\n-Gristle</font>"
+  },
+  "PickUpSound": "1D4C0F:Fallout4.esm",
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "140D7D:Fallout4.esm"
+}

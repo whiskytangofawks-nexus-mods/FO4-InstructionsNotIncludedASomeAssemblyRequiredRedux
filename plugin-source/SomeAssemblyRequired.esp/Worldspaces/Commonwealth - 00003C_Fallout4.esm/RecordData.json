@@ -68,6 +68,17 @@
       },
       {
         "MutagenObjectType": "PlacedObject",
+        "FormKey": "004D35:SomeAssemblyRequired.esp",
+        "MajorRecordFlagsRaw": 1024,
+        "Fallout4MajorRecordFlags": [
+          "0x400"
+        ],
+        "Base": "004D34:SomeAssemblyRequired.esp",
+        "Position": "-55590, 68133, 6883",
+        "Rotation": "0, 0, 2.356"
+      },
+      {
+        "MutagenObjectType": "PlacedObject",
         "FormKey": "169427:Fallout4.esm",
         "MajorRecordFlagsRaw": 3072,
         "VersionControl": 13442,
